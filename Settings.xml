@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Mode mode="BUILD">
+		<Arg string="C:/Users/henry/Documents/Path of Building/Builds/Imported build.xml"/>
+		<Arg string="Imported build"/>
+	</Mode>
+	<Accounts/>
+	<SharedItems/>
+	<Misc showFlavourText="true" betaTest="nil" defaultGemQuality="0" buildSortMode="NAME" nodePowerTheme="RED/BLUE" disableDevAutoSave="nil" colorPositive="^x33FF77" colorNegative="^xDD0022" colorHighlight="^xFF0000" dpiScaleOverridePercent="0" showThousandsSeparators="true" edgeSearchHighlight="true" thousandsSeparator="," showPublicBuilds="true" decimalSeparator="." invertSliderScrollDirection="nil" defaultItemAffixQuality="0.5" connectionProtocol="nil" showWarnings="true" slotOnlyTooltips="true" notSupportedModTooltips="true" showTitlebarName="true" defaultCharLevel="1" POESESSID=""/>
+</PathOfBuilding>
